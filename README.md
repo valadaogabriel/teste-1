@@ -1,6 +1,3 @@
-
-# Vou reconstruir o HTML de forma mais limpa, evitando surrogates
-
 html_content = r'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
